@@ -1,0 +1,41 @@
+\begin{tabular}{lcccc}
+\tabularnewline\toprule\toprule
+Dependent Variable:&\multicolumn{4}{c}{Total Distinct Energy Services}\\
+Model:&(1) & (2) & (3) & (4)\\
+\midrule
+\emph{Variables}&  & & & \\
+Daily Electricity Hours&0.033$^{***}$&0.031$^{***}$&0.028$^{***}$&0.022$^{***}$\\
+  &(0.003)&(0.003)&(0.003)&(0.004)\\
+Monthly Outage Days&-0.010$^{***}$&-0.005&-0.002&0.002\\
+  &(0.003)&(0.003)&(0.003)&(0.004)\\
+Household Size&0.008$^{**}$&0.013$^{***}$&0.018$^{***}$&0.021$^{***}$\\
+  &(0.004)&(0.004)&(0.004)&(0.006)\\
+Log Monthly Expenditure&0.530$^{***}$&0.487$^{***}$&0.453$^{***}$&0.331$^{***}$\\
+  &(0.023)&(0.023)&(0.023)&(0.033)\\
+Education: At least 10th&0.477$^{***}$&0.478$^{***}$&0.447$^{***}$&0.285$^{***}$\\
+  &(0.026)&(0.026)&(0.025)&(0.045)\\
+SC/ST: Yes&-0.250$^{***}$&-0.257$^{***}$&-0.268$^{***}$&-0.121\\
+  &(0.029)&(0.030)&(0.031)&(0.123)\\
+House Structure: Pucca&0.576$^{***}$&0.566$^{***}$&0.534$^{***}$&0.425$^{***}$\\
+  &(0.026)&(0.025)&(0.026)&(0.043)\\
+BPL/AAY: Yes&-0.309$^{***}$&-0.288$^{***}$&-0.283$^{***}$&-0.220$^{***}$\\
+  &(0.024)&(0.024)&(0.025)&(0.045)\\
+Time To City&-0.004$^{***}$&-0.003$^{***}$&  &  \\
+  &(0.0009)&(0.0009)&  &  \\
+Village Community Spaces&0.008$^{***}$&0.007$^{***}$&  &  \\
+  &(0.001)&(0.002)&  &  \\
+\midrule
+\emph{Fixed-effects}&  & & & \\
+Year (2)&Yes&Yes&Yes&Yes\\
+State (6)&Yes&&&\\
+District (54)&&Yes&&\\
+Village (756)&&&Yes&\\
+Household (8,192)&&&&Yes\\
+\midrule
+\emph{Fit statistics}&  & & & \\
+Observations& 13,409&13,409&13,449&13,449\\
+R$^2$ & 0.34611&0.376&0.44505&0.80768\\
+\bottomrule\bottomrule
+\multicolumn{5}{l}{\emph{One-way (Village) standard-errors in parentheses}}\\
+\multicolumn{5}{l}{\emph{Signif. Codes: ***: 0.01, **: 0.05, *: 0.1}}\\
+\end{tabular}

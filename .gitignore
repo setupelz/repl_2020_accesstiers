@@ -1,0 +1,25 @@
+# Data/raw/poolweights_dec31.dta (95 MB) is downloaded from Harvard Dataverse
+# (doi:10.7910/DVN/JXP0YF) by Code/00_download_inputs.R.
+/Data/raw/poolweights_dec31.dta
+/Data/processed/
+
+# Local material kept out of the release: identifiable deposit files, manuscript
+# source, hand-typed tables, past logs and outputs
+_not_for_release/
+_local/
+
+# R environment
+/renv/library/
+/renv/staging/
+/renv/local/
+/renv/cellar/
+/renv/lock/
+/renv/python/
+/renv/sandbox/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# OS
+.DS_Store

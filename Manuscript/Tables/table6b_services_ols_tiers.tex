@@ -1,0 +1,41 @@
+\begin{tabular}{lcccc}
+\tabularnewline\toprule\toprule
+Dependent Variable:&\multicolumn{4}{c}{Total Distinct Energy Services}\\
+Model:&(1) & (2) & (3) & (4)\\
+\midrule
+\emph{Variables}&  & & & \\
+Availability Tier&0.243$^{***}$&0.220$^{***}$&0.196$^{***}$&0.165$^{***}$\\
+  &(0.021)&(0.021)&(0.021)&(0.030)\\
+Reliability Tier&0.004&-0.011&-0.011&-0.013\\
+  &(0.011)&(0.011)&(0.011)&(0.015)\\
+Household Size&0.008$^{**}$&0.013$^{***}$&0.018$^{***}$&0.021$^{***}$\\
+  &(0.004)&(0.004)&(0.004)&(0.006)\\
+Log Monthly Expenditure&0.527$^{***}$&0.483$^{***}$&0.451$^{***}$&0.334$^{***}$\\
+  &(0.023)&(0.023)&(0.023)&(0.033)\\
+Education: At least 10th&0.481$^{***}$&0.483$^{***}$&0.452$^{***}$&0.289$^{***}$\\
+  &(0.025)&(0.025)&(0.025)&(0.044)\\
+SC/ST: Yes&-0.251$^{***}$&-0.258$^{***}$&-0.266$^{***}$&-0.109\\
+  &(0.029)&(0.030)&(0.031)&(0.114)\\
+House Structure: Pucca&0.575$^{***}$&0.565$^{***}$&0.534$^{***}$&0.439$^{***}$\\
+  &(0.026)&(0.025)&(0.026)&(0.043)\\
+BPL/AAY: Yes&-0.315$^{***}$&-0.294$^{***}$&-0.286$^{***}$&-0.232$^{***}$\\
+  &(0.025)&(0.024)&(0.025)&(0.044)\\
+Time to city&-0.004$^{***}$&-0.003$^{***}$&  &  \\
+  &(0.0009)&(0.0009)&  &  \\
+Village Community Spaces&0.009$^{***}$&0.007$^{***}$&  &  \\
+  &(0.001)&(0.002)&  &  \\
+\midrule
+\emph{Fixed-effects}&  & & & \\
+Year (2)&Yes&Yes&Yes&Yes\\
+State (6)&Yes&&&\\
+District (54)&&Yes&&\\
+Village (756)&&&Yes&\\
+Household (8,200)&&&&Yes\\
+\midrule
+\emph{Fit statistics}&  & & & \\
+Observations& 13,625&13,625&13,665&13,665\\
+R$^2$ & 0.34463&0.37504&0.44462&0.80327\\
+\bottomrule\bottomrule
+\multicolumn{5}{l}{\emph{One-way (Village) standard-errors in parentheses}}\\
+\multicolumn{5}{l}{\emph{Signif. Codes: ***: 0.01, **: 0.05, *: 0.1}}\\
+\end{tabular}

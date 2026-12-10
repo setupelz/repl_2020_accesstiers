@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this archive, cite the paper below. The data are cited by their Dataverse DOI."
+title: "Replication archive: Measuring and explaining household access to electrical energy services: Evidence from rural northern India"
+type: software
+license: MIT
+authors:
+  - family-names: Pelz
+    given-names: Setu
+    affiliation: International Institute for Applied Systems Analysis
+    orcid: https://orcid.org/0000-0002-3528-8679
+  - family-names: Urpelainen
+    given-names: Johannes
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/JXP0YF
+    description: "Harvard Dataverse replication deposit (data and 2020 code), CC0 1.0"
+preferred-citation:
+  type: article
+  title: "Measuring and explaining household access to electrical energy services: Evidence from rural northern India"
+  authors:
+    - family-names: Pelz
+      given-names: Setu
+    - family-names: Urpelainen
+      given-names: Johannes
+  journal: "Energy Policy"
+  volume: 145
+  start: 111782
+  year: 2020
+  doi: 10.1016/j.enpol.2020.111782
