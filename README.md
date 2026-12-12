@@ -1,5 +1,9 @@
 # Measuring and explaining household access to electrical energy services: Evidence from rural northern India
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122538.svg)](https://doi.org/10.5281/zenodo.25122538)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25122538 (all versions).
+
 Replication archive for:
 
 > Pelz, S. and Urpelainen, J. (2020). Measuring and explaining household access
